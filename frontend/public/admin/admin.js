@@ -1,5 +1,6 @@
 // Minimal admin UI JS with separate deploy support
-let apiBase = localStorage.getItem('tm_admin_api_base') || '';
+const DEFAULT_API_BASE = 'https://tm-live-backend.fly.dev';
+let apiBase = localStorage.getItem('tm_admin_api_base') || DEFAULT_API_BASE;
 function el(id){return document.getElementById(id)}
 let adminToken = localStorage.getItem('tm_admin_token') || '';
 let adminSocket = null;
